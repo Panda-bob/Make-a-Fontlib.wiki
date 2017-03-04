@@ -1,1 +1,2 @@
 Welcome to the Make-a-Fontlib wiki!
+  you can find the wiki from https://en.wikipedia.org/wiki/Glyph_Bitmap_Distribution_Format ,https://en.wikipedia.org/wiki/Netpbm_format and https://en.wikipedia.org/wiki/GNU_Unifont
